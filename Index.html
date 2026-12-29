@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027 ಸೂಪರ್ ಆಪ್</title>
+<style>
+body{font-family:sans-serif;background:linear-gradient(135deg,#0f0c29,#302b63);color:#fff;margin:0;padding:10px;text-align:center}
+.hdr{background:linear-gradient(90deg,#ff8c00,#ff0055);padding:12px;border-radius:12px;margin-bottom:10px}
+.ad{min-height:55px;background:rgba(255,255,255,0.1);margin:10px auto;border-radius:8px;max-width:350px}
+.tabs{display:flex;gap:5px;max-width:420px;margin:0 auto 12px}
+.tb{flex:1;padding:10px 4px;border:none;border-radius:10px;background:rgba(255,255,255,0.15);color:#fff;font-weight:bold;font-size:12px}
+.tb.act{background:#ffd700;color:#000}
+.box{max-width:420px;margin:auto;background:rgba(255,255,255,0.1);padding:18px;border-radius:15px;border:1px solid #ffd700}
+.tc{display:none}.tc.act{display:block}
+input{width:90%;padding:12px;border-radius:10px;border:none;margin:8px 0;text-align:center;font-size:15px}
+.btn{width:95%;padding:12px;border-radius:10px;border:none;background:#0072ff;color:#fff;font-weight:bold;font-size:15px;margin-top:8px}
+.sh{background:#25D366;margin-top:15px}
+.res{display:none;background:rgba(0,0,0,0.6);padding:12px;border-radius:10px;margin-top:12px;border-left:4px solid #ffd700;line-height:1.5}
+.wh{width:110px;height:110px;margin:12px auto;border-radius:50%;border:5px solid #ffd700;background:conic-gradient(#ff0055 0 25%,#ff8c00 25% 50%,#00c6ff 50% 75%,#25D366 75% 100%);display:flex;align-items:center;justify-content:center;font-size:30px;transition:2s}
+</style>
+</head>
+<body>
+<div class="hdr"><h3 style="margin:0">✨ 2027 ಸೂಪರ್ ಜ್ಯೋತಿಷ್ಯ ಆಪ್ ✨</h3></div>
+<div class="ad" id="ad-top"></div>
+<div class="tabs">
+<button class="tb act" onclick="ot('t1',this)">🕉️ ರಾಶಿ</button>
+<button class="tb" onclick="ot('t2',this)">❤️ ಮ್ಯಾಚ್</button>
+<button class="tb" onclick="ot('t3',this)">💰 ಲಕ್ಕಿ ನಂ.</button>
+<button class="tb" onclick="ot('t4',this)">🎡 ಚಕ್ರ</button>
+</div>
+<div class="box">
+<div id="t1" class="tc act">
+<h4>2027 ವೈದಿಕ ರಾಶಿ & ಮೈತ್ರಿ</h4>
+<input id="n1" placeholder="ನಿಮ್ಮ ಹೆಸರು (ಉದಾ: Sagar)...">
+<button class="btn" onclick="cAstro()">ಭವಿಷ್ಯ ನೋಡಿ</button>
+<div class="res" id="r1"></div>
+</div>
+<div id="t2" class="tc">
+<h4>2027 ಪ್ರೀತಿ & ಸ್ನೇಹ ಮ್ಯಾಚಿಂಗ್</h4>
+<input id="m1" placeholder="ನಿಮ್ಮ ಹೆಸರು...">
+<input id="m2" placeholder="ಇಷ್ಟದವರ ಹೆಸರು...">
+<button class="btn" onclick="cMatch()">ಸ್ಕೋರ್ ನೋಡಿ</button>
+<div class="res" id="r2"></div>
+</div>
+<div id="t3" class="tc">
+<h4>2027 ಲಕ್ಕಿ ಸಂಖ್ಯೆ & ಧನಯೋಗ</h4>
+<input id="l1" placeholder="ನಿಮ್ಮ ಹೆಸರು...">
+<button class="btn" onclick="cLuck()">ಲಕ್ಕಿ ನಂಬರ್ ನೋಡಿ</button>
+<div class="res" id="r3"></div>
+</div>
+<div id="t4" class="tc">
+<h4>2027 ಅದೃಷ್ಟ ಚಕ್ರ (Spin)</h4>
+<div class="wh" id="whl">🎁</div>
+<button class="btn" onclick="spn()">ಚಕ್ರ ತಿರುಗಿಸಿ</button>
+<div class="res" id="r4"></div>
+</div>
+<button class="btn sh" onclick="shr()">📲 WhatsApp ನಲ್ಲಿ ಶೇರ್ ಮಾಡಿ</button>
+</div>
+<script>
+function ot(id,b){document.querySelectorAll('.tc').forEach(e=>e.classList.remove('act'));document.querySelectorAll('.tb').forEach(e=>e.classList.remove('act'));document.getElementById(id).classList.add('act');b.classList.add('act')}
+const ad={S:['ಕುಂಭ (ಶನಿ)','G, R, A, M','ಶ್ರಮಕ್ಕೆ ದೊಡ್ಡ ಧನಲಾಭ ಮತ್ತು ಗೌರವ ಸಿಗಲಿದೆ.'],R:['ತುಲಾ (ಶುಕ್ರ)','S, M, K, T','ಪ್ರೀತಿ, ವಿವಾಹ ಮತ್ತು ಹೊಸ ವಾಹನ ಯೋಗವಿದೆ.'],A:['ಮೇಷ (ಕುಜ)','L, S, V, R','ಹೊಸ ಕೆಲಸ ಮತ್ತು ಉದ್ಯೋಗದಲ್ಲಿ ಉನ್ನತ ಸ್ಥಾನವಿದೆ.'],K:['ಮಿಥುನ (ಬುಧ)','G, R, S, P','ವ್ಯಾಪಾರ ಮತ್ತು ಶಿಕ್ಷಣದಲ್ಲಿ ದೊಡ್ಡ ಯಶಸ್ಸು ಸಿಗಲಿದೆ.'],M:['ಸಿಂಹ (ಸೂರ್ಯ)','S, R, D, H','ಸಮಾಜದಲ್ಲಿ ನಾಯಕತ್ವ ಮತ್ತು ಧನಲಾಭವಿದೆ.'],P:['ಕನ್ಯಾ (ಬುಧ)','K, S, V, B','ಹಳೆಯ ಸಾಲ ತೀರಿ ಹೊಸ ಹೂಡಿಕೆಯಿಂದ ಲಾಭವಿದೆ.'],G:['ಕುಂಭ/ಮಿಥುನ','S, K, R, A','ದೀರ್ಘಕಾಲದ ಕನಸು ನನಸಾಗುವ ಯೋಗವಿದೆ.'],V:['ವೃಷಭ (ಶುಕ್ರ)','B, A, S, P','ಕುಟುಂಬದಲ್ಲಿ ಶುಭ ಕಾರ್ಯ ಮತ್ತು ಸುಖ-ಸಮೃದ್ಧಿ ಇದೆ.']};
+function cAstro(){let n=document.getElementById('n1').value.trim();if(!n)return alert('ಹೆಸರು ಹಾಕಿ!');let d=ad[n[0].toUpperCase()]||['ಗುರು ಯೋಗ','S, R, A, K','2027 ರಲ್ಲಿ ಹೊಸ ಅವಕಾಶ ಮತ್ತು ಆರ್ಥಿಕ ಲಾಭವಿದೆ.'];let r=document.getElementById('r1');r.style.display='block';r.innerText='🌟 ರಾಶಿ: '+d[0]+'\n❤️ ಮೈತ್ರಿ ಅಕ್ಷರ: '+d[1]+'\n📜 ಫಲ: '+d[2]}
+function cMatch(){let a=document.getElementById('m1').value.trim(),b=document.getElementById('m2').value.trim();if(!a||!b)return alert('ಇಬ್ಬರ ಹೆಸರು ಹಾಕಿ!');let s=((a.length+b.length)*7)%24+75;let r=document.getElementById('r2');r.style.display='block';r.innerText='💖 '+a+' & '+b+'\n🔥 ಮ್ಯಾಚಿಂಗ್ ಸ್ಕೋರ್: '+s+'%\n2027 ರಲ್ಲಿ ನಿಮ್ಮ ಬಾಂಧವ್ಯ ಇನ್ನಷ್ಟು ಗಟ್ಟಿಯಾಗಲಿದೆ!'}
+function cLuck(){let n=document.getElementById('l1').value.trim();if(!n)return alert('ಹೆಸರು ಹಾಕಿ!');let num=(n.length%9)+1,days=['ಭಾನುವಾರ','ಸೋಮವಾರ','ಮಂಗಳವಾರ','ಬುಧವಾರ','ಗುರುವಾರ','ಶುಕ್ರವಾರ','ಶನಿವಾರ'];let r=document.getElementById('r3');r.style.display='block';r.innerText='🔢 2027 ಲಕ್ಕಿ ನಂಬರ್: '+num+'\n📅 ಶುಭ ದಿನ: '+days[n.length%7]+'\n💰 ಏಪ್ರಿಲ್ ನಂತರ ಹೊಸ ಆದಾಯದ ದಾರಿ ತೆರೆಯಲಿದೆ.'}
+let dg=0;function spn(){dg+=1440+Math.floor(Math.random()*360);document.getElementById('whl').style.transform='rotate('+dg+'deg)';let p=['ಅನಿರೀಕ್ಷಿತ ಧನಲಾಭ!','ಹೊಸ ವಾಹನ ಖರೀದಿ ಯೋಗ!','ಪ್ರೀತಿ & ಕುಟುಂಬದಲ್ಲಿ ದೊಡ್ಡ ಖುಷಿ!','ನಿಮ್ಮ ದೊಡ್ಡ ಕನಸು ನನಸಾಗಲಿದೆ!'];setTimeout(()=>{let r=document.getElementById('r4');r.style.display='block';r.innerText='🎉 2027 ಸರ್‌ಪ್ರೈಸ್: '+p[Math.floor(Math.random()*p.length)]},2000)}
+function shr(){let t='✨ 2027 ರ ರಾಶಿ ಫಲ, ಮ್ಯಾಚಿಂಗ್, ಲಕ್ಕಿ ನಂಬರ್ & ಅದೃಷ್ಟ ಚಕ್ರ—ಎಲ್ಲವೂ ಒಂದೇ ಆಪ್‌ನಲ್ಲಿ! ಈಗಲೇ ನೋಡಿ 👇\nhttps://github.io({text:t});else window.open('https://wa.me)}
+</script>
+</body>
+</html>
